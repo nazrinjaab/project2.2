@@ -1,0 +1,11 @@
+C:\Users\nazri\OneDrive\Desktop\Code Academy\Example\Library\src\Core\Library.Domain\bin\Debug\net8.0\Library.Domain.deps.json
+C:\Users\nazri\OneDrive\Desktop\Code Academy\Example\Library\src\Core\Library.Domain\bin\Debug\net8.0\Library.Domain.dll
+C:\Users\nazri\OneDrive\Desktop\Code Academy\Example\Library\src\Core\Library.Domain\bin\Debug\net8.0\Library.Domain.pdb
+C:\Users\nazri\OneDrive\Desktop\Code Academy\Example\Library\src\Core\Library.Domain\obj\Debug\net8.0\Library.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nazri\OneDrive\Desktop\Code Academy\Example\Library\src\Core\Library.Domain\obj\Debug\net8.0\Library.Domain.AssemblyInfoInputs.cache
+C:\Users\nazri\OneDrive\Desktop\Code Academy\Example\Library\src\Core\Library.Domain\obj\Debug\net8.0\Library.Domain.AssemblyInfo.cs
+C:\Users\nazri\OneDrive\Desktop\Code Academy\Example\Library\src\Core\Library.Domain\obj\Debug\net8.0\Library.Domain.csproj.CoreCompileInputs.cache
+C:\Users\nazri\OneDrive\Desktop\Code Academy\Example\Library\src\Core\Library.Domain\obj\Debug\net8.0\Library.Domain.dll
+C:\Users\nazri\OneDrive\Desktop\Code Academy\Example\Library\src\Core\Library.Domain\obj\Debug\net8.0\refint\Library.Domain.dll
+C:\Users\nazri\OneDrive\Desktop\Code Academy\Example\Library\src\Core\Library.Domain\obj\Debug\net8.0\Library.Domain.pdb
+C:\Users\nazri\OneDrive\Desktop\Code Academy\Example\Library\src\Core\Library.Domain\obj\Debug\net8.0\ref\Library.Domain.dll

@@ -1,0 +1,24 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace Library.Domain.Entities.Common
+{
+    public enum Gender
+    {
+        Female = 1,
+        Male = 2,
+        Other = 3,
+        Unknown = 4
+    }
+    public enum Status
+    {
+        Confirmed,
+        Started,
+        Completed,
+        Canceled
+    }
+}
